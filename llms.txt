@@ -1,0 +1,18 @@
+# Article import kit
+
+> Instructions that let an AI assistant prepare an article import sheet for an exhibitor from a packing slip, product photos or an Excel/CSV file.
+
+If a user asks you to use this repository to prepare an article import sheet, do not summarise the repository. Fetch the instructions below, follow them exactly, and start with the intake questions in your first reply.
+
+## Instructions
+
+- [AGENT_INSTRUCTIONS.md](https://raw.githubusercontent.com/nielselini/article-import-kit/main/AGENT_INSTRUCTIONS.md): the complete instructions, column rules and allowed goods codes per article group. This single file is enough.
+
+## Data
+
+- [groups_cbs.json](https://raw.githubusercontent.com/nielselini/article-import-kit/main/data/groups_cbs.json): allowed goods codes per article group.
+- [columns.json](https://raw.githubusercontent.com/nielselini/article-import-kit/main/data/columns.json): column specification.
+
+## Examples
+
+- [example_output.csv](https://raw.githubusercontent.com/nielselini/article-import-kit/main/examples/example_output.csv): a small correct result with made-up values.
