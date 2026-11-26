@@ -1,0 +1,6 @@
+# Nooit publiceren
+docs/superpowers/
+**/superpowers/
+*superpowers*
+.claude/
+CLAUDE.md

@@ -1,0 +1,98 @@
+[
+  {
+    "column": "Exposant nummer",
+    "type": "integer",
+    "required": "yes",
+    "rule": "Your exhibitor number. Same on every row. Ask the user once."
+  },
+  {
+    "column": "Uw artikelnummer",
+    "type": "text, max 10 chars",
+    "required": "yes",
+    "rule": "Your own article number (SKU)."
+  },
+  {
+    "column": "Barcode",
+    "type": "text, 13 digits (EAN-13)",
+    "required": "yes",
+    "rule": "Never invent. Leave empty and report if missing."
+  },
+  {
+    "column": "Omschrijving",
+    "type": "text, max 35 chars, ASCII only",
+    "required": "yes",
+    "rule": "Short Dutch description. Pattern: type + dimensions + model name + colour/material."
+  },
+  {
+    "column": "Etiket",
+    "type": "Permanent or Non Permanent",
+    "required": "yes",
+    "rule": "Permanent = regular range. Non Permanent = clearance, seasonal or one-off."
+  },
+  {
+    "column": "Verkoopprijs Excl",
+    "type": "number, 2 decimals",
+    "required": "yes",
+    "rule": "Selling price excluding VAT. Not the purchase price."
+  },
+  {
+    "column": "BTW",
+    "type": "H",
+    "required": "yes",
+    "rule": "VAT rate code. H = high rate (default)."
+  },
+  {
+    "column": "Artikelgroep NAAM",
+    "type": "one of the 29 group names",
+    "required": "yes",
+    "rule": "Group NAME, never the code. Dropdown in the template."
+  },
+  {
+    "column": "Eigen kenmerk",
+    "type": "text, max 30 chars",
+    "required": "no",
+    "rule": "Free attribute such as material, shape or dimension note."
+  },
+  {
+    "column": "CBS CODE",
+    "type": "8 digits, allowed for the chosen group only",
+    "required": "yes",
+    "rule": "Goods code. Only codes listed for the chosen group are allowed."
+  },
+  {
+    "column": "Land van herkomst",
+    "type": "ISO 3166 alpha-2",
+    "required": "yes",
+    "rule": "Country of origin, for example CN, IN, NL, VN."
+  },
+  {
+    "column": "Gewicht in grammen",
+    "type": "integer",
+    "required": "yes",
+    "rule": "Weight of one unit in grams. Report estimates."
+  },
+  {
+    "column": "Bestelbaar",
+    "type": "Ja or Nee",
+    "required": "yes",
+    "rule": "Ja when the article can be ordered."
+  },
+  {
+    "column": "Maximale levertijd in dagen",
+    "type": "integer",
+    "required": "yes",
+    "rule": "Maximum delivery time in days. Default 10."
+  },
+  {
+    "column": "Bestelfactor",
+    "type": "integer",
+    "required": "yes",
+    "rule": "Order multiple (units per carton or set). Default 1."
+  },
+  {
+    "column": "Bestelbaar tm",
+    "type": "date DD-MM-YYYY",
+    "required": "no",
+    "rule": "Last orderable date. Use 31-12-2299 when there is no end date. Empty when Bestelbaar is Nee."
+  }
+]
