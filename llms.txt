@@ -4,6 +4,10 @@
 
 If a user asks you to use this repository to prepare an article import sheet, do not summarise the repository. Fetch the instructions below, follow them exactly, and start with the intake questions in your first reply.
 
+## For people
+
+- [Copy page](https://nielselini.github.io/article-import-kit/): a web page with a button that copies the complete instructions, for users whose assistant cannot open links.
+
 ## Instructions
 
 - [AGENT_INSTRUCTIONS.md](https://raw.githubusercontent.com/nielselini/article-import-kit/main/AGENT_INSTRUCTIONS.md): the complete instructions, column rules and allowed goods codes per article group. This single file is enough.
